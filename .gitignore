@@ -1,0 +1,30 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Generated output
+output/*
+!output/.gitkeep
+
+# Temporary files
+*.tmp
+*.wav
+
+# macOS
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
