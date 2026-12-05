@@ -26,7 +26,7 @@ jobs:
 
       - name: Package application
         run: |
-          pyinstaller --noconfirm --clean --windowed --onedir `
+          pyinstaller --noconfirm --clean --windowed --onefile `
             --name LocalTranscriber `
             --collect-all customtkinter `
             --collect-all cactus `
